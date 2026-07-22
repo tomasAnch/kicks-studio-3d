@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kicks Studio">
+  <rect width="64" height="64" rx="14" fill="#0f0f12" />
+  <path
+    d="M16 44 C 16 32, 22 24, 32 24 C 38 24, 42 26, 46 30 L 50 30 L 50 36 L 47 36 C 48 38, 48 40, 48 42 L 48 44 Z"
+    fill="#d4ff3f"
+  />
+  <path
+    d="M30 30 L 34 30 L 34 36 L 30 36 Z M 30 38 L 34 38 L 34 44 L 30 44 Z"
+    fill="#0f0f12"
+  />
+</svg>
